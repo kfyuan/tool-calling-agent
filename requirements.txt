@@ -1,0 +1,11 @@
+# 核心依赖
+# 注意：openai 旧版（<1.60）搭配 httpx>=0.28 会报
+#   TypeError: __init__() got an unexpected keyword argument 'proxies'
+# 所以这里同时锁定 httpx 上限。
+openai>=1.30,<2
+httpx<0.28
+matplotlib>=3.5
+
+# 可选：只有跑 app.py 的网页界面才需要
+# Python 3.8 用 gradio 4.x；Python >=3.10 可以上 gradio 5.x
+# gradio>=4.0,<5.0

@@ -1,0 +1,8 @@
+.venv/
+.venv-ui/
+__pycache__/
+*.pyc
+.env
+data.db
+charts/
+eval/results/

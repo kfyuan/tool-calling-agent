@@ -1,0 +1,5 @@
+# 统一按 LF 存进仓库，避免 Windows 换行符把 diff 弄脏
+* text=auto eol=lf
+
+*.png binary
+*.db binary
